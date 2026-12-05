@@ -1,0 +1,22 @@
+# Compilacao C++
+build/
+*.o
+*.out
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Documentos, relatorios e arquivos auxiliares locais
+*.docx
+*.pdf
+PLANO_DE_IMPLEMENTACAO.md
+DOCUMENTACAO.md
+scripts/preencher_relatorio.py
+data/tabelas_resumo.md
+
+# Arquivos temporarios de editores / LibreOffice
+~$*.docx
+.~lock.*
+.DS_Store
