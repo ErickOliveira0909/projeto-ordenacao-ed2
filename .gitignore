@@ -1,0 +1,16 @@
+# Compilacao C++
+build/
+*.o
+*.out
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Documentos e temporarios locais
+*.docx
+*.pdf
+~$*.docx
+.~lock.*
+.DS_Store
